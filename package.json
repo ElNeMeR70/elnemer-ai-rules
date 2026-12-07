@@ -1,0 +1,14 @@
+{
+  "name": "elnemer-ai-rules",
+  "version": "1.0.0",
+  "description": "80 battle-tested .cursorrules, CLAUDE.md & AGENTS.md engineering blueprints for AI coding agents.",
+  "type": "module",
+  "bin": {
+    "elnemer-rules": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "homepage": "https://tools.elnemer-ai.com/dev/ai-rules.php",
+  "license": "MIT"
+}
